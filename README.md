@@ -58,14 +58,6 @@ npm run lint
 
 ## 开发环境配置
 
-### 推荐 IDE 设置
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (请禁用 Vetur)
-
-### TypeScript 支持
-TypeScript 默认无法处理 `.vue` 导入的类型信息，我们使用 `vue-tsc` 替代 `tsc` 进行类型检查。在编辑器中需要 [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) 来让 TypeScript 语言服务识别 `.vue` 类型。
-
-### 自定义配置
-参考 [Vite 配置文档](https://vite.dev/config/)
 
 ## 详细使用指南
 
@@ -91,8 +83,7 @@ TypeScript 默认无法处理 `.vue` 导入的类型信息，我们使用 `vue-t
 
 ### 4. 导出功能
 - **导出 PDF**: 使用 html2canvas + jsPDF 将预览内容转换为 PDF
-- **导出 DOCX**: 将 HTML 内容转换为 Word 文档格式
-
+- **导出 HTML**: 下载html文件
 ## 项目结构
 
 ```
@@ -135,38 +126,7 @@ apiKey: "your-api-key"
 model: "your-model-name"
 ```
 
-## 注意事项
 
-### 🔐 安全提醒
-- API 密钥通过前端输入，请注意保护隐私
-- 建议在生产环境中将 API 配置移至服务端
-- 不要在代码中硬编码真实的 API 密钥
-
-### 🛠️ 开发建议
-- 目前使用客户端方案进行 PDF 导出，样式复原度较高
-- DOCX 导出功能有限，建议先导出 PDF 再转换
-- AI 功能需要有效的 API 配置才能使用
-
-### ⚠️ 已知问题
-- Node.js 版本警告（20.18.3 < 20.19+）但不影响功能
-- 构建后 chunk 较大，可考虑代码分割优化
-- PDF 导出依赖客户端截图，复杂布局可能有细微差异
-
-## 功能扩展建议
-
-### 🚀 后续优化方向
-1. **服务端集成**: 将 AI 和导出功能移至服务端
-2. **模板系统**: 支持多种简历模板选择
-3. **数据存储**: 添加本地存储或云端保存功能
-4. **批量导出**: 支持批量生成多份简历
-5. **国际化**: 支持多语言切换
-6. **打印优化**: 改进打印样式和分页逻辑
-
-### 🔧 技术优化
-1. **代码分割**: 减少首次加载资源大小
-2. **PWA 支持**: 离线使用能力
-3. **性能优化**: 大文件处理和内存管理
-4. **测试覆盖**: 添加单元测试和集成测试
 
 ## 贡献指南
 
